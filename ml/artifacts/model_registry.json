@@ -1,0 +1,180 @@
+[
+  {
+    "model_name": "ticket_classifier",
+    "algorithm": "Logistic Regression",
+    "version": "v1.0.0",
+    "artifact_path": "ml\\artifacts\\ticket_classifier.joblib",
+    "metrics": {
+      "algorithm": "Logistic Regression",
+      "tuned_params": "C=1.0",
+      "validation_macro_f1": 0.9417,
+      "accuracy": 0.9333,
+      "precision": 0.9353,
+      "recall": 0.9333,
+      "f1_score": 0.9332,
+      "macro_f1": 0.933,
+      "roc_auc": 0.9485,
+      "prediction_latency_ms": 0.0993,
+      "confusion_matrix": [
+        [
+          23,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          23,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          21,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          22,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          1,
+          20,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          24,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          22,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          23,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          24,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          22
+        ]
+      ],
+      "labels": [
+        "Application errors",
+        "Cloud infrastructure issues",
+        "Database issues",
+        "Email issues",
+        "Hardware issues",
+        "Network issues",
+        "Other issues",
+        "Password and access issues",
+        "Security incidents",
+        "Software issues"
+      ]
+    }
+  },
+  {
+    "model_name": "priority_predictor",
+    "algorithm": "LogisticRegression (C=0.5)",
+    "version": "v1.0.0",
+    "artifact_path": "ml\\artifacts\\priority_predictor.joblib",
+    "metrics": {
+      "accuracy": 0.9875,
+      "macro_f1": 0.986,
+      "f1_score": 0.9875,
+      "roc_auc": 0.9992,
+      "prediction_latency_ms": 0.1104
+    }
+  },
+  {
+    "model_name": "sla_breach_predictor",
+    "algorithm": "LogisticRegression",
+    "version": "v1.0.0",
+    "artifact_path": "ml\\artifacts\\sla_breach_predictor.joblib",
+    "metrics": {
+      "accuracy": 0.6708,
+      "macro_f1": 0.6706,
+      "f1_score": 0.6714,
+      "roc_auc": 0.7293,
+      "prediction_latency_ms": 0.0377
+    }
+  }
+]

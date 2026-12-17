@@ -1,0 +1,37 @@
+# Legacy Flask UI (preserved for backward compatibility)
+Flask==3.0.3
+Flask-SQLAlchemy==3.1.1
+Flask-WTF==1.2.1
+Werkzeug==3.0.3
+WTForms==3.1.2
+
+# FastAPI Enterprise Backend
+fastapi>=0.104.1
+uvicorn[standard]>=0.30.0
+SQLAlchemy>=2.0.36
+pydantic[email]>=2.10.0
+email-validator>=2.1.0
+alembic>=1.13.0
+python-dotenv>=1.0.1
+python-multipart>=0.0.9
+PyJWT>=2.9.0
+httpx>=0.27.0
+redis>=5.0.0
+
+# Machine Learning & Data Engineering
+scikit-learn>=1.5.0
+xgboost>=2.0.3
+pandas>=2.2.0
+numpy>=1.26.0
+joblib>=1.4.0
+
+# NLP, RAG & Agentic AI
+sentence-transformers>=3.0.0
+transformers>=4.44.0
+langchain>=0.3.0
+langgraph>=0.2.0
+google-generativeai>=0.8.0
+qdrant-client>=1.11.0
+
+# Testing
+pytest>=8.2.2

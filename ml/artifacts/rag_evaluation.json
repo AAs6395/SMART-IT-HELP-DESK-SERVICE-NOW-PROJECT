@@ -1,0 +1,69 @@
+{
+  "evaluated_at": "2026-12-17T13:08:25.988862+00:00",
+  "vector_backend": "local-numpy-qdrant-compat",
+  "embedding_backend": "deterministic-hashed-ngram-384",
+  "num_queries": 6,
+  "metrics": {
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "citation_correctness": 1.0,
+    "answer_relevance": 0.4551,
+    "faithfulness": 0.9471
+  },
+  "cases": [
+    {
+      "query": "Corporate VPN disconnects every 10 minutes with timeout errors",
+      "top_hit": "Corporate VPN Drops and Gateway Timeout Troubleshooting Guide",
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "citation_correctness": 1.0,
+      "answer_relevance": 0.375,
+      "faithfulness": 0.96
+    },
+    {
+      "query": "Active Directory account locked out after password change and MFA not working",
+      "top_hit": "Active Directory Account Lockout & MFA Reset SOP",
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "citation_correctness": 1.0,
+      "answer_relevance": 0.5,
+      "faithfulness": 0.9583
+    },
+    {
+      "query": "PostgreSQL production connection pool exhausted remaining connection slots",
+      "top_hit": "PostgreSQL Connection Pool Exhaustion Incident Resolution",
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "citation_correctness": 1.0,
+      "answer_relevance": 0.4286,
+      "faithfulness": 0.9524
+    },
+    {
+      "query": "Suspected phishing email with fake payroll login link reported by employee",
+      "top_hit": "Phishing & Credential Compromise Incident Response Policy",
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "citation_correctness": 1.0,
+      "answer_relevance": 0.3,
+      "faithfulness": 0.9524
+    },
+    {
+      "query": "Kubernetes pods stuck in CrashLoopBackOff OOMKilled after deployment",
+      "top_hit": "Kubernetes CrashLoopBackOff and OOMKilled Diagnostic Runbook",
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "citation_correctness": 1.0,
+      "answer_relevance": 0.5714,
+      "faithfulness": 0.9545
+    },
+    {
+      "query": "Outlook not receiving emails and SPF 550 bounce errors",
+      "top_hit": "Outlook Connectivity, Autodiscover, and SPF Bounce Troubleshooting",
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "citation_correctness": 1.0,
+      "answer_relevance": 0.5556,
+      "faithfulness": 0.9048
+    }
+  ]
+}

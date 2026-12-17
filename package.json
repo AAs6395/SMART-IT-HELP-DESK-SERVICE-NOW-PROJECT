@@ -1,0 +1,11 @@
+{
+  "name": "resolvedesk-ai-workspace",
+  "private": true,
+  "version": "2.0.0",
+  "scripts": {
+    "install:frontend": "npm --prefix frontend install",
+    "dev": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "test": "npm --prefix frontend test"
+  }
+}
